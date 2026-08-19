@@ -1,0 +1,31 @@
+project:
+  name: synthetic_minimal_demo
+  variant: synthetic
+
+input:
+  pmf_bootstrap: data/bsResult.xvg
+  pullx: data/umb*_pullx.npy
+
+physics:
+  temperature_K: 298.15
+  dt_ps: 0.02
+  umbrella_force_constant: 1000.0
+
+friction:
+  exponential_components: 2
+  fit_points: 800
+  position_stride: 1
+  solvent_force_frames: all
+  savgol_window: 11
+  savgol_polynomial: 3
+
+analysis:
+  pmf_error_scale: 1.0
+  workers: 1
+  exponential_component_scan: false
+  convergence_scan: false
+  no_plots: true
+
+output:
+  directory: output
+  formats: [png]

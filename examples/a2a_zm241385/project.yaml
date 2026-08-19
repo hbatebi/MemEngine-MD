@@ -1,0 +1,7 @@
+# Copy the packaged quick example or create full-resolution system configs,
+# then list them here for sequential execution.
+systems:
+  - WT.yaml
+  - T256A.yaml
+  - E169Q.yaml
+  - E169A.yaml

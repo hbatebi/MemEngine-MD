@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: MemEngine-MD
+message: "Please cite the software release and the associated article."
+type: software
+authors:
+  - family-names: Batebi
+    given-names: Hossein
+    affiliation: Department of Physics, Freie Universität Berlin
+  - family-names: Netz
+    given-names: Roland R.
+    affiliation: Department of Physics, Freie Universität Berlin
+version: 0.1.1
+date-released: 2026-08-19
+repository-code: https://github.com/hbatebi/MemEngine-MD
+license: BSD-3-Clause
+url: https://github.com/hbatebi/MemEngine-MD

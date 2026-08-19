@@ -1,0 +1,75 @@
+{
+  "name": "MemEngine-MD",
+  "version": "0.1.1",
+  "tested_python": "3.13.5",
+  "tests_passed": 7,
+  "tested_commands": [
+    "python -m compileall -q src tests",
+    "pytest (7 passed)",
+    "python -m pip wheel --no-build-isolation --no-deps . -w dist",
+    "memengine-md --version",
+    "memengine-md --help",
+    "memengine-md example run minimal",
+    "memengine-md validate <minimal-config>",
+    "memengine-md compare <six archived publication result directories>"
+  ],
+  "bundled_examples": [
+    "minimal synthetic",
+    "A2A-ZM241385 WT quick configuration"
+  ],
+  "external_quick_dataset": {
+    "filename": "100.zip",
+    "sha256": "f50bf0718f2bfddc6bde81129302e810a2c1def28180c28084e12a0a09f42d20",
+    "windows": 26,
+    "dt_ps": 2.0,
+    "duration_ns": 800.0,
+    "verification_note": "Companion 100.zip is not bundled in the source archive; its recorded SHA-256 and reference values are retained for the separate data deposit."
+  },
+  "quick_run_result": {
+    "gamma_eff_tau_s": 260.2536908510902,
+    "gamma_pos_tau_s": 1141.7705141718893,
+    "gamma_sol": "skipped because dt=2 ps"
+  },
+  "reference_outputs": [
+    "WT",
+    "T256A",
+    "E169Q",
+    "E169A"
+  ],
+  "tested_on": "2026-08-19",
+  "installed_wheel_smoke_test": {
+    "status": "passed",
+    "example": "minimal",
+    "estimators": [
+      "gamma_eff",
+      "gamma_pos",
+      "gamma_sol"
+    ],
+    "outputs": [
+      "memengine_results.json",
+      "friction_three_methods_windows.csv",
+      "friction_three_methods_profiles.csv",
+      "pmf_with_bootstrap_error.csv",
+      "mfpt_with_pmf_error_profiles.csv"
+    ]
+  },
+  "publication_result_readback": {
+    "status": "passed",
+    "systems": [
+      "A2A WT",
+      "A2A T256A",
+      "A2A E169Q",
+      "A2A E169A",
+      "N-HSP90 compound 18",
+      "RNase S-S15"
+    ],
+    "tau_eff_s": [
+      274.737730441169,
+      14.085921556126722,
+      2.7519486299428793,
+      0.33781609083480274,
+      2169.4839016790247,
+      2258.5217811198795
+    ]
+  }
+}

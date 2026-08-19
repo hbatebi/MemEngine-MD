@@ -1,0 +1,18 @@
+datasets:
+  a2a-wt-quick:
+    title: A2A-ZM241385 WT quick tutorial dataset
+    status: local-archive-ready
+    archive_name: 100.zip
+    archive_size_bytes: 79978129
+    sha256: f50bf0718f2bfddc6bde81129302e810a2c1def28180c28084e12a0a09f42d20
+    windows: 26
+    sampling_interval_ps: 2.0
+    trajectory_duration_ns: 800.0
+    supported_estimators: [gamma_eff, gamma_pos]
+    unsupported_estimators: [gamma_sol]
+    note: Add the Zenodo DOI after the dataset is deposited.
+  a2a-zm241385-full:
+    title: Full A2A-ZM241385 WT and variant reproduction dataset
+    status: pending-deposit
+    required_sampling_interval_ps: 0.02
+    variants: [WT, T256A, E169Q, E169A]

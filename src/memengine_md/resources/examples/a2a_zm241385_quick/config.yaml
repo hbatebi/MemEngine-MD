@@ -1,0 +1,31 @@
+project:
+  name: A2A_ZM241385_WT_quick
+  variant: WT
+
+input:
+  pmf_bootstrap: bsResult.xvg
+  pullx: ~/.cache/memengine-md/datasets/a2a-wt-quick/*pullx*.npy
+
+physics:
+  # The uploaded files are already strided 100-fold: 0.02 ps x 100 = 2 ps.
+  kbt_kj_mol: 2.478
+  dt_ps: 2.0
+  umbrella_force_constant: 1000.0
+
+friction:
+  exponential_components: 4
+  fit_points: 10000
+  position_stride: 1
+  skip_solvent_force: true
+
+analysis:
+  pmf_error_scale: 1.0
+  workers: 1
+  exponential_component_scan: false
+  exponential_component_values: [2, 3, 4, 5, 6]
+  convergence_scan: false
+  quick_plots: true
+
+output:
+  directory: output_WT_quick
+  formats: [svg, png]

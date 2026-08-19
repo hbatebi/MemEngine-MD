@@ -1,0 +1,11 @@
+{
+  "description": "Reference output from the supplied stride-100 WT tutorial dataset. Values are tutorial outputs and do not replace full-resolution publication results.",
+  "version": "0.1.1",
+  "gamma_eff_tau_s": 260.2536908510902,
+  "gamma_pos_tau_s": 1141.7705141718893,
+  "barrier_kj_mol": 61.35026712762552,
+  "window_count": 26,
+  "dt_ps": 2.0,
+  "gamma_sol_skipped": true,
+  "recommended_regression_rtol": 0.02
+}
