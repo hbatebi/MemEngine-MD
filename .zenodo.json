@@ -1,0 +1,31 @@
+{
+  "title": "MemEngine-MD: memory-resolved ligand-dissociation kinetics from umbrella sampling",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Batebi, Hossein",
+      "affiliation": "Department of Physics, Freie Universität Berlin"
+    },
+    {
+      "name": "Tepper, Lucas",
+      "affiliation": "Department of Physics, Freie Universität Berlin"
+    },
+    {
+      "name": "Netz, Roland R.",
+      "affiliation": "Department of Physics, Freie Universität Berlin"
+    }
+  ],
+  "description": "Open-source extraction of spatial friction profiles and mean first-passage times from umbrella-sampling trajectories.",
+  "license": "bsd-3-clause",
+  "version": "0.1.1",
+  "access_right": "open",
+  "keywords": [
+    "molecular dynamics",
+    "ligand residence time",
+    "enhanced sampling",
+    "umbrella sampling",
+    "mean first-passage time",
+    "friction memory"
+  ],
+  "language": "eng"
+}
