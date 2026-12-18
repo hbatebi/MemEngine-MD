@@ -1,5 +1,13 @@
 # MemEngine-MD
 
+**Predicting ligand residence times from restrained molecular dynamics.**
+
+<p align="center">
+  <img src="memengine-md-workflow.png" alt="MemEngine-MD workflow: restrained molecular dynamics, free-energy and friction profiles, and residence-time benchmarks" width="720">
+</p>
+
+*Workflow overview and residence-time benchmarks (Batebi, Tepper and Netz, manuscript Figure 1).*
+
 MemEngine-MD is an installable command-line workflow for converting an
 umbrella-sampling PMF and restrained coordinate trajectories into three
 position-dependent friction descriptions and mean first-passage-time estimates:
